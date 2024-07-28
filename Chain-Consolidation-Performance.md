@@ -1,4 +1,4 @@
-Result Data and Image## 
+## Result Data and Image
 
 | Thread | NoGc 10% long txn | TB-Collect 10% long txn | TB-Collect-hash 10% long txn | NoGc no long txn | TB-Collect no long txn | TB-Collect-hash no long txn |
 |--------|--------------------|--------------------------|------------------------------|------------------|------------------------|-----------------------------|
