@@ -8,6 +8,8 @@
 | 1       | 0.908 | 0.699      | 0.661   | 0.748 | 0.68 | 0.68 |
 
 
+(b) Scalable on TPCC
+
 
 Threads | NoGC | TB-Collect | OneShot | Steam | Zen | N2DB
 -- | -- | -- | -- | -- | -- | --
@@ -20,6 +22,7 @@ Threads | NoGC | TB-Collect | OneShot | Steam | Zen | N2DB
 70 | 1.850457 | 1.683401 | 1.297518 | 1.022348 | 1.390478 | 1.135061
 80 | 1.851359 | 1.679503 | 1.295127 | 0.992610 | 1.386523 | 1.038711
 
+(c) Latency on TPCC
 
 
 |       | NoGC | TB-Collect | OneShot | N2DB | Zen | Steam |
