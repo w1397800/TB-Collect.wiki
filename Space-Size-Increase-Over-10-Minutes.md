@@ -1,15 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<body>
-
-<h2>Result Data and Image</h2>
+## Result Data and Image
 
 
-
-
-
-
-
-</body>
-</html>
+| Storage | NoGc | TB-Collect | OneShot | N2DB | Steam | Zen  |
+|---------|------|------------|---------|------|-------|------|
+| NVM     | 510  | 93         | 175     | 232  | 241   | 298  |
+| DRAM    | 153  | 62         | 31      | 38   | 33    | 63   |
