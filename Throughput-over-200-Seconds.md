@@ -1,6 +1,6 @@
 ## Result Data and Image
 
-<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure12.png" alt="Example Image" width="600" height="350">
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure13.png" alt="Example Image" width="600" height="350">
 
 | Time | NoGC   | TB-Collect | OneShot | Steam   | Zen     | N2DB    |
 |------|--------|------------|---------|---------|---------|---------|
