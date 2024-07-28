@@ -1,6 +1,6 @@
 ## Result Data and Image
 
-###Throughput over 200 Seconds
+### Throughput over 200 Seconds
 
 
 | Time | NoGC   | TB-Collect | OneShot | Steam   | Zen     | N2DB    |
