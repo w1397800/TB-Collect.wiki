@@ -1,6 +1,6 @@
 ## Result Data and Image
 ### YCSB Scalability with 50% and 100% Writes
-(a) 50% Writes
+**(a) 50% Writes**
 
 <img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure8a.png" alt="Example Image" width="600" height="350">
 
@@ -18,7 +18,7 @@
 
 
 
-(b) 100% Writes
+**(b) 100% Writes**
 
 <img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure8b.png" alt="Example Image" width="600" height="350">
 
@@ -35,6 +35,8 @@
 
 ### YCSB Performance with Varying Zipf Distribution
 
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure9.png" alt="Example Image" width="600" height="350">
+
 | Zipf | NoGC    | TB-Collect | OneShot | Steam  | Zen    | N2DB   |
 |------|---------|------------|---------|--------|--------|--------|
 | 0    | 0.649232| 0.551696   | 0.460767| 0.428528| 0.486871| 0.441322|
@@ -46,6 +48,9 @@
 ### YCSB Performance with Varying Transaction Sizes
 
 **Throughout**
+
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure10a.png" alt="Example Image" width="600" height="350">
+
 | Thread | NoGC      | TB-Collect | OneShot   | Steam    | Zen      | N2DB     |
 |--------|-----------|------------|-----------|----------|----------|----------|
 | 1      | 8.004516  | 6.803825   | 5.603317  | 0.937542 | 6.00338  | 1.243045 |
