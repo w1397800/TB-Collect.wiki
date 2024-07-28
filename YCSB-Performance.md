@@ -47,9 +47,11 @@
 
 ### YCSB Performance with Varying Transaction Sizes
 
-**Throughout**
 
 <img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure10.png" alt="Example Image" width="600" height="350">
+
+
+**Throughout**
 
 | Thread | NoGC      | TB-Collect | OneShot   | Steam    | Zen      | N2DB     |
 |--------|-----------|------------|-----------|----------|----------|----------|
