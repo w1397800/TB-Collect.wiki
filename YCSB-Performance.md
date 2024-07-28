@@ -2,6 +2,8 @@
 ### YCSB Scalability with 50% and 100% Writes
 (a) 50% Writes
 
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure8a.png" alt="Example Image" width="600" height="350">
+
 | Threads | NoGC   | TB-Collect | OneShot | Steam  | Zen    | N2DB   |
 |---------|--------|------------|---------|--------|--------|--------|
 | 10      | 0.3758 | 0.3194     | 0.2631  | 0.2480 | 0.2819 | 0.2557 |
@@ -17,6 +19,8 @@
 
 
 (b) 100% Writes
+
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure8b.png" alt="Example Image" width="600" height="350">
 
 | Threads | NoGC   | TB-Collect | OneShot | Steam  | Zen    | N2DB   |
 |---------|--------|------------|---------|--------|--------|--------|
