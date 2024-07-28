@@ -1,5 +1,7 @@
 ## Result Data and Image
 
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure11.png" alt="Example Image" width="600" height="350">
+
 | Thread | NoGc 10% long txn | TB-Collect 10% long txn | TB-Collect-hash 10% long txn | NoGc no long txn | TB-Collect no long txn | TB-Collect-hash no long txn |
 |--------|--------------------|--------------------------|------------------------------|------------------|------------------------|-----------------------------|
 | 10     | 0.351743           | 0.277685                 | 0.242685                     | 0.781872         | 0.633278               | 0.625353                    |
