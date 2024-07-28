@@ -2,8 +2,9 @@
 
 
 (a) Performance Ratio on TPCC
-![](https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure10.png)
 
+
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure10.png" alt="Example Image" width="600" height="350">
 
 | NoGC | TB-Collect | OneShot | Steam | Zen  | N2DB |
 |------|------------|---------|-------|------|------|
