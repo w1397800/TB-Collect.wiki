@@ -1,11 +1,12 @@
 ## Result Data and Image
 
 
+(a) Performance Ratio on TPCC
+
 | Threads | NoGC  | TB-Collect | OneShot | Steam | Zen  | N2DB |
 |---------|-------|------------|---------|-------|------|------|
 | 1       | 0.908 | 0.699      | 0.661   | 0.748 | 0.68 | 0.68 |
 
-(a) Performance Ratio on TPCC
 
 
 Threads | NoGC | TB-Collect | OneShot | Steam | Zen | N2DB
