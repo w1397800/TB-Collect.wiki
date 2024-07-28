@@ -49,7 +49,7 @@
 
 **Throughout**
 
-<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure10a.png" alt="Example Image" width="600" height="350">
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure10.png" alt="Example Image" width="600" height="350">
 
 | Thread | NoGC      | TB-Collect | OneShot   | Steam    | Zen      | N2DB     |
 |--------|-----------|------------|-----------|----------|----------|----------|
