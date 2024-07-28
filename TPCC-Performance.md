@@ -4,7 +4,7 @@
 (a) Performance Ratio on TPCC
 
 
-<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure10.png" alt="Example Image" width="600" height="350">
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure7a.png" alt="Example Image" width="600" height="350">
 
 | NoGC | TB-Collect | OneShot | Steam | Zen  | N2DB |
 |------|------------|---------|-------|------|------|
@@ -13,7 +13,7 @@
 
 (b) Scalable on TPCC
 
-
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure7b.png" alt="Example Image" width="600" height="350">
 Threads | NoGC | TB-Collect | OneShot | Steam | Zen | N2DB
 -- | -- | -- | -- | -- | -- | --
 10 | 1.114516 | 1.013469 | 0.780223 | 0.735634 | 0.835805 | 0.757822
@@ -27,7 +27,7 @@ Threads | NoGC | TB-Collect | OneShot | Steam | Zen | N2DB
 
 (c) Latency on TPCC
 
-
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure7c.png" alt="Example Image" width="600" height="350">
 |       | NoGC | TB-Collect | OneShot | N2DB | Zen | Steam |
 |-------|------|------------|---------|------|-----|-------|
 | avg   | 50   | 65         | 90      | 91   | 82  | 110   |
