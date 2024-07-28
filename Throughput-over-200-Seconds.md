@@ -1,8 +1,5 @@
 ## Result Data and Image
 
-### Throughput over 200 Seconds
-
-
 | Time | NoGC   | TB-Collect | OneShot | Steam   | Zen     | N2DB    |
 |------|--------|------------|---------|---------|---------|---------|
 |1	|1.883972 |	1.785657	|1.325799	|1.274646	|1.749813	|1.299074  |          
