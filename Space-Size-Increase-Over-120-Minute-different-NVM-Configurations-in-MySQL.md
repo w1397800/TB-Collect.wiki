@@ -1,6 +1,6 @@
 ## Result Data and Image
 
-<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure16.png" alt="Example Image" width="600" height="400">
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure16.png" alt="Example Image" width="600" height="350">
 
 
 | Type | MyTB-Collect | My_TVCP | My_BS | My_PC |
