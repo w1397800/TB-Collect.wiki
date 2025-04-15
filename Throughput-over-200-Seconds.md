@@ -208,7 +208,7 @@
 
  
 
-|  | Average Throughput | Standard Deviation |
+|            | Average Throughput | Standard Deviation |
 |------------|--------------------|---------------------|
 | NoGC       | 1.872757           | 0.035020            |
 | TB-Collect | 1.743471           | 0.057645            |
