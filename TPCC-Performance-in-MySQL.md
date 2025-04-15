@@ -9,3 +9,24 @@
 | C     | 90%, 70%                         | 128B             |
 | D     | 90%, 90%                         | 128B             |
 | E     | 100%, 100%                       | 64B              |
+
+
+(a) Scalability on TPCC 
+
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure15a.png" alt="Example Image" width="600" height="350">
+
+(b) Throughput on TPCC
+
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure15b.png" alt="Example Image" width="600" height="350">
+
+(c) Latency on TPCC
+
+
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure15c.png" alt="Example Image" width="600" height="350">
+
+
+
+
+
+
+
