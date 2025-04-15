@@ -1,6 +1,5 @@
-## Result Data and Image
 
-### NVM Configuration
+## NVM Configuration
 
 | Config | Read/Write Bandwidth (% of DRAM) | Cache Line Size |
 |-------|----------------------------------|------------------|
@@ -10,6 +9,7 @@
 | D     | 90%, 90%                         | 128B             |
 | E     | 100%, 100%                       | 64B              |
 
+## Result Data and Image
 
 (a) Scalability on TPCC 
 
