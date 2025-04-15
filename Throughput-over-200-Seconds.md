@@ -205,7 +205,7 @@
 |199 |	1.79558		|1.78622	|	1.316407|	1.201142|	1.572129|	1.26455 |
 |200 |	1.794316	|1.770914	|1.314323	|1.208849	|1.570939|	1.247102    |
 
-<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure13b.png" alt="Example Image" width="600" height="450">
+<img src="https://github.com/w1397800/TB-Collect/blob/master/experiment_results/GCFigure13b.png" alt="Example Image" width="600" height="350">
 
  
 
@@ -217,91 +217,4 @@
 | Steam      | 1.237205           | 0.032438            |
 | Zen        | 1.410654           | 0.475442            |
 | N2DB       | 1.274831           | 0.033121            |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
